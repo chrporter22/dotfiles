@@ -8,6 +8,77 @@
 # uv-managed Python virtualenv for the data stack.
 # Terminal: Alacritty. PDF viewer: Skim (translucent).
 # Container runtime: Docker Desktop.
+#
+# PACKAGES INSTALLED:
+#
+# === Core CLI ===
+# git        - version control
+# wget       - download files from the web
+# stow       - GNU Stow, symlink manager for dotfiles
+# htop       - interactive process viewer
+# fastfetch  - system info tool (neofetch replacement)
+# ripgrep    - recursive grep replacement, fast code search
+# fzf        - fuzzy finder for the command line
+# tmux       - terminal multiplexer
+# tree       - directory listing as a tree
+# jq         - JSON processor/query tool
+# gh         - GitHub CLI
+#
+# === Languages & Toolchains ===
+# cmake      - build system generator
+# make       - build automation tool
+# go         - Go programming language
+# rustup     - Rust toolchain installer
+# nodejs     - JavaScript runtime
+# npm        - Node.js package manager
+# python     - Python interpreter
+# r          - R language for statistical computing
+# pipx       - install Python CLI tools in isolated envs
+# uv         - fast Python package/project manager (Ruff)
+#
+# === Terminal & Fonts ===
+# Alacritty               - GPU-accelerated terminal emulator (cask)
+# font-jetbrains-mono-nerd - JetBrains Mono with Nerd Font glyphs
+# font-font-awesome        - Font Awesome icon font
+# font-fira-code-nerd      - Fira Code with Nerd Font glyphs
+#
+# === PDF Viewers ===
+# Skim - PDF reader with translucent background (cask)
+#
+# === Applications ===
+# Docker             - container runtime (cask)
+# Firefox            - web browser (cask)
+# Visual Studio Code - code editor (cask)
+#
+# === Data Science System Libs ===
+# gsl        - GNU Scientific Library
+# openblas   - optimized BLAS linear algebra library
+# hdf5       - Hierarchical Data Format for large datasets
+# netcdf     - Network Common Data Form for scientific data
+# postgresql - PostgreSQL relational database
+# mysql      - MySQL relational database
+# redis      - in-memory key-value store / cache
+# nmap       - network discovery / security scanner
+#
+# === Python venv packages (uv -> ~/.venvs/data-science) ===
+# numpy        - numerical computing (ndarrays, linear algebra)
+# pandas       - data manipulation / DataFrame library
+# scipy        - scientific computing (optimization, stats, signal)
+# matplotlib   - plotting and visualization
+# seaborn      - statistical data visualization (built on matplotlib)
+# scikit-learn - machine learning (classification, regression, clustering)
+# jupyterlab   - interactive notebook / development environment
+#
+# === LaTeX ===
+# MacTeX - full TeX Live distribution (cask)
+#
+# === Editors ===
+# vim     - terminal text editor
+# neovim  - modern Vim fork, used with lazy.nvim
+#
+# === Editor Plugins (installed separately) ===
+# lazy.nvim - Neovim plugin manager
+# TPM       - Tmux Plugin Manager
 # =============================================
 
 DRY_RUN=false

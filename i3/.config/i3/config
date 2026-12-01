@@ -23,6 +23,7 @@ gaps bottom 0
 
 
 exec --no-startup-id picom
+exec --no-startup-id ~/.config/i3/monitor-layout.sh
 # exec feh --bg-scale ~/home/cporter/.config/backgrounds/wallpaper.jpg
 # exec_always --no-startup-id feh --bg-scale ~/backgrounds/nice-blue-background.png
 exec --no-startup-id xrdb -merge ~/.Xresources

@@ -8,10 +8,11 @@
 #   - Managing your dotfiles with `stow`
 #   - Setting up Neovim/Tmux plugins, TPM, Zathura, etc.
 #   - Detecting architecture (x86_64 or ARM64 for Raspberry Pi)
-# 
+#
 # Pairs with headless Raspberry Pi 5 NVMe/SD deploy script,
 # for dotfile parity across devices.
 # =============================================
+# Comment 3: This script installs the data science stack and dotfiles on Arch Linux.
 
 DRY_RUN=false
 SKIPPED_LOG="$HOME/install_skipped_packages.log"
